@@ -11,7 +11,7 @@ importScripts("https://www.gstatic.com/firebasejs/12.15.0/firebase-app-compat.js
 importScripts("https://www.gstatic.com/firebasejs/12.15.0/firebase-messaging-compat.js");
 
 firebase.initializeApp({
-  apiKey: "AIzaSyA_9cQQpOiK6lL-7m-d0RJsO0O-Bocx-V0",
+  apiKey: "AIzaSyA_9cQQp0iK6lL-7m-d0RJsO0O-Bocx-V0",
   authDomain: "speakdobre.firebaseapp.com",
   projectId: "speakdobre",
   storageBucket: "speakdobre.firebasestorage.app",
